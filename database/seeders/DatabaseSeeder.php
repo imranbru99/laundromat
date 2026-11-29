@@ -250,5 +250,7 @@ Staff: floor intake and machine notes."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
